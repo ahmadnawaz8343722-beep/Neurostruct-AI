@@ -1,0 +1,5 @@
+configuration,modalities,severity_f1,rul_mae_days,compliance_citation_acc,overall_f1
+1. CV-Only,Attention U-Net + EDT,1.0,,0.0,0.65
+2. Sensor-ML-Only,FFT + XGBoost/RF,0.9153,153.16,0.0,0.659
+3. Multimodal CV+ML/DL,CV + FFT + 1D-CNN-BiLSTM,0.9153,154.43,0.0,0.778
+4. Full Neuro-Symbolic,CV + ML/DL + Hybrid ACI RAG,0.9153,154.43,1.0,0.9365

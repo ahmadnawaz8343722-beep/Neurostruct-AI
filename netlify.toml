@@ -1,0 +1,33 @@
+# Netlify Static Frontend Configuration for NeuroStruct-AI
+# Publishes the `web/` directory and optionally injects `window.API_BASE_URL`
+# from the Netlify environment variable `API_BASE_URL` at build time.
+
+[build]
+  publish = "web"
+  command = 'if [ -n "$API_BASE_URL" ]; then printf "window.API_BASE_URL = \"%s\";\n" "$API_BASE_URL" > web/config.js; fi'
+
+# Security headers for the frontend
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Ensure runtime backend config is never stale in browser cache
+[[headers]]
+  for = "/config.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+# Backward-compatible rewrite if anything references /web/*
+[[redirects]]
+  from = "/web/*"
+  to = "/:splat"
+  status = 200
+
+# SPA fallback
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

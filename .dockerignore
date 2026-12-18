@@ -1,0 +1,29 @@
+# Exclude large raw training datasets and local dev artifacts from Docker build context
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.DS_Store
+Thumbs.db
+dashboard/
+experiments/
+netlify.toml
+
+# Exclude large Crack500 / synthetic training datasets while keeping tiny demo assets
+data/raw/images/
+data/raw/masks/
+data/raw/crack_masks/
+data/raw/crack_images/*
+!data/raw/crack_images/demo_*.png
+data/raw/sensor_logs/*
+!data/raw/sensor_logs/demo_*.csv
+
+# Exclude ephemeral generated overlays, reports, and uploads
+data/processed/overlays/*
+data/processed/reports/*
+data/processed/uploads/*

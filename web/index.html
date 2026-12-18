@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroStruct-AI | Enterprise Structural Health Monitoring Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="min-h-screen antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+  <div class="cad-grid-bg"></div>
+  <div class="cad-glow-orb orb-cyan"></div>
+  <div class="cad-glow-orb orb-emerald"></div>
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 border-b border-cyan-500/15 bg-slate-950/80 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-400 to-emerald-400 flex items-center justify-center shadow-lg shadow-cyan-500/20">
+          <i data-lucide="cpu" class="w-5 h-5 text-slate-950"></i>
+        </div>
+        <div>
+          <span class="text-lg font-bold tracking-tight text-white">NeuroStruct<span class="text-cyan-400">-AI</span></span>
+          <span class="hidden sm:inline-block ml-2 text-[11px] px-2 py-0.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 text-emerald-300 font-medium">
+            NEURO-SYMBOLIC SHM v1.0
+          </span>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#studio" class="hover:text-cyan-400 transition">Inspection Studio</a>
+        <a href="#telemetry" class="hover:text-cyan-400 transition">Vibration Telemetry</a>
+        <a href="#copilot" class="hover:text-cyan-400 transition">ACI RAG Copilot</a>
+        <a href="#benchmarks" class="hover:text-cyan-400 transition">Research Ablation</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <div id="api-status-pill" class="flex items-center gap-2 text-xs px-3 py-1.5 rounded-full bg-slate-900 border border-slate-700 text-slate-300">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Engine Ready</span>
+        </div>
+        <button id="btn-download-pdf" class="neon-btn-primary px-3.5 py-1.5 rounded-lg text-xs flex items-center gap-1.5 cursor-pointer">
+          <i data-lucide="file-down" class="w-4 h-4"></i>
+          <span>Export PDF Report</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-10">
+    <!-- Hero Banner -->
+    <section class="glass-card p-6 sm:p-8 relative overflow-hidden">
+      <div class="grid lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/25 text-cyan-300 text-xs font-semibold">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            Attention U-Net + Grad-CAM + XGBoost/SHAP + 1D-CNN-BiLSTM + Hybrid ACI RAG
+          </div>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
+            Enterprise Structural Health Monitoring &amp;
+            <span class="bg-gradient-to-r from-cyan-400 via-emerald-300 to-teal-400 bg-clip-text text-transparent">
+              ACI Code Compliance AI
+            </span>
+          </h1>
+          <p class="text-slate-300 text-sm sm:text-base max-w-2xl">
+            Unify sub-millimeter CNN crack metrology, 3-axis accelerometer FFT fatigue prognostics, and clause-cited ACI 224R-01 &amp; ACI 562 remediation synthesis in one real-time neuro-symbolic pipeline.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-1">
+            <button onclick="runPreset('severe')" class="neon-btn-primary px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 cursor-pointer">
+              <i data-lucide="zap" class="w-4 h-4"></i>
+              Run Critical Bridge Pier Demo
+            </button>
+            <button onclick="runPreset('hairline')" class="px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-800/80 hover:bg-slate-700/80 border border-slate-600/60 text-slate-100 flex items-center gap-2 cursor-pointer transition">
+              <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+              Run Healthy Deck Demo
+            </button>
+          </div>
+        </div>
+        <div class="lg:col-span-4 grid grid-cols-2 gap-3">
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="text-xs text-slate-400">CV Metrology</div>
+            <div class="text-xl font-bold text-cyan-400 mt-1">EDT + Pinhole</div>
+            <div class="text-[11px] text-slate-400 mt-1">Sub-mm crack width</div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="text-xs text-slate-400">Prognostics</div>
+            <div class="text-xl font-bold text-emerald-400 mt-1">RUL + SHAP</div>
+            <div class="text-[11px] text-slate-400 mt-1">1D-CNN + Bi-LSTM</div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="text-xs text-slate-400">Compliance</div>
+            <div class="text-xl font-bold text-amber-400 mt-1">ACI 224R / 562</div>
+            <div class="text-[11px] text-slate-400 mt-1">FAISS + BM25 Hybrid</div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="text-xs text-slate-400">Latency</div>
+            <div id="hero-latency" class="text-xl font-bold text-white mt-1">— ms</div>
+            <div class="text-[11px] text-slate-400 mt-1">End-to-end pipeline</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Interactive Inspection Studio -->
+    <section id="studio" class="grid lg:grid-cols-12 gap-6">
+      <!-- Left: Upload & Controls -->
+      <div class="lg:col-span-5 glass-card p-6 space-y-5">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="scan-eye" class="w-5 h-5 text-cyan-400"></i>
+            Multimodal Inspection Studio
+          </h2>
+          <button id="btn-webcam" class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-cyan-300 flex items-center gap-1 cursor-pointer">
+            <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+            Webcam
+          </button>
+        </div>
+
+        <!-- Webcam Preview (hidden until toggled) -->
+        <div id="webcam-box" class="hidden space-y-2 p-3 rounded-xl bg-slate-900 border border-cyan-500/30">
+          <video id="webcam-video" autoplay playsinline class="w-full rounded-lg max-h-48 object-cover"></video>
+          <button id="btn-capture-cam" class="w-full py-1.5 rounded-lg bg-cyan-500 text-slate-950 font-semibold text-xs cursor-pointer">
+            Capture Concrete Frame
+          </button>
+        </div>
+
+        <!-- Drag & Drop Image Upload -->
+        <div id="dropzone" class="border-2 border-dashed border-slate-700 hover:border-cyan-400/60 rounded-xl p-5 text-center cursor-pointer transition bg-slate-900/50">
+          <input type="file" id="image-input" accept="image/*" class="hidden" />
+          <i data-lucide="upload-cloud" class="w-8 h-8 text-cyan-400 mx-auto mb-2"></i>
+          <p class="text-sm font-medium text-slate-200">Drop concrete surface image here or click to browse</p>
+          <p id="selected-image-name" class="text-xs text-slate-400 mt-1">Supports PNG, JPG (auto-resized to 256×256)</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Structure Asset Name</label>
+            <input id="structure-name" type="text" value="Bridge Pier #B-04" class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-white focus:border-cyan-400 outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Calibration (mm / px)</label>
+            <input id="mm-per-px" type="number" step="0.01" value="0.15" class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-white focus:border-cyan-400 outline-none" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">ACI 224R-01 Exposure</label>
+            <select id="exposure-select" class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-white focus:border-cyan-400 outline-none">
+              <option value="dry_air">Dry Air (0.41 mm)</option>
+              <option value="humidity_moist_soil" selected>Moist / Soil (0.30 mm)</option>
+              <option value="deicing_chemicals">Deicing Chemicals (0.18 mm)</option>
+              <option value="seawater_spray">Seawater Spray (0.15 mm)</option>
+              <option value="water_retaining">Water-Retaining (0.10 mm)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Sensor CSV (Optional)</label>
+            <input type="file" id="sensor-input" accept=".csv" class="w-full text-xs text-slate-300 file:mr-2 file:py-1.5 file:px-2.5 file:rounded-lg file:border-0 file:bg-slate-800 file:text-cyan-300 cursor-pointer" />
+          </div>
+        </div>
+
+        <button id="btn-analyze" class="w-full neon-btn-primary py-3 rounded-xl text-sm flex items-center justify-center gap-2 cursor-pointer">
+          <i data-lucide="radar" class="w-4 h-4"></i>
+          Run Neuro-Symbolic Inspection
+        </button>
+      </div>
+
+      <!-- Right: Split-Image Slider + Radial Gauges -->
+      <div class="lg:col-span-7 glass-card p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="layers" class="w-5 h-5 text-emerald-400"></i>
+            Attention U-Net &amp; Grad-CAM Inspector
+          </h2>
+          <div class="flex items-center gap-2 text-xs">
+            <button id="mode-seg" class="px-3 py-1 rounded-lg bg-cyan-500/20 border border-cyan-400/50 text-cyan-300 font-semibold cursor-pointer">
+              Neon Mask
+            </button>
+            <button id="mode-cam" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-slate-300 cursor-pointer">
+              Grad-CAM Heatmap
+            </button>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-12 gap-5 items-center">
+          <!-- Interactive Before/After Split Slider -->
+          <div class="md:col-span-7">
+            <div id="scan-wrapper" class="scan-container">
+              <div id="laser-beam" class="laser-beam hidden"></div>
+              <div class="split-viewer">
+                <img id="img-before" src="" alt="Original Surface" />
+                <div id="split-overlay-wrap" class="split-overlay-wrap">
+                  <img id="img-after" src="" alt="AI Overlay" />
+                </div>
+                <div id="split-divider" class="split-divider"></div>
+                <div id="split-handle" class="split-handle">↔</div>
+                <input id="split-range" type="range" min="0" max="100" value="50" class="split-range" />
+              </div>
+            </div>
+            <div class="flex justify-between text-[11px] text-slate-400 mt-1.5 px-1">
+              <span>◀ Original Concrete</span>
+              <span>AI Segmentation / Grad-CAM ▶</span>
+            </div>
+          </div>
+
+          <!-- Animated SVG Radial Gauges -->
+          <div class="md:col-span-5 space-y-4">
+            <div class="p-4 rounded-xl bg-slate-900/75 border border-slate-800 flex items-center gap-4">
+              <svg class="w-20 h-20 shrink-0" viewBox="0 0 80 80">
+                <circle class="gauge-ring-bg" cx="40" cy="40" r="32"></circle>
+                <circle id="gauge-health-ring" class="gauge-ring-fg" cx="40" cy="40" r="32" stroke="#10b981" stroke-dasharray="201.06" stroke-dashoffset="201.06"></circle>
+                <text id="gauge-health-text" x="40" y="44" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700">—</text>
+              </svg>
+              <div>
+                <div class="text-xs text-slate-400">Structural Health Index</div>
+                <div id="severity-badge" class="text-sm font-bold text-emerald-400 mt-0.5">Awaiting Scan</div>
+                <div id="rul-text" class="text-xs text-slate-300 mt-1">RUL: — days</div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3 rounded-xl bg-slate-900/75 border border-slate-800">
+                <div class="text-[11px] text-slate-400">Max Crack Width</div>
+                <div id="metric-max-width" class="text-lg font-bold text-cyan-400 mt-0.5">— mm</div>
+                <div id="metric-aci-limit" class="text-[11px] text-slate-400">Limit: — mm</div>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-900/75 border border-slate-800">
+                <div class="text-[11px] text-slate-400">Stiffness Loss</div>
+                <div id="metric-stiffness" class="text-lg font-bold text-amber-400 mt-0.5">— %</div>
+                <div id="metric-crack-len" class="text-[11px] text-slate-400">Length: — mm</div>
+              </div>
+            </div>
+
+            <div id="compliance-banner" class="p-3 rounded-xl bg-slate-900/90 border border-slate-700 text-xs font-semibold text-slate-200">
+              Status: Ready for inspection
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Live Vibration Telemetry & SHAP -->
+    <section id="telemetry" class="grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 glass-card p-6 space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="activity" class="w-5 h-5 text-cyan-400"></i>
+            3-Axis Accelerometer FFT Modal Spectrum
+          </h2>
+          <div class="flex items-center gap-2 text-xs">
+            <button onclick="loadSensorStream('critical')" class="px-2.5 py-1 rounded-lg bg-rose-500/15 border border-rose-500/40 text-rose-300 cursor-pointer">Critical Stream</button>
+            <button onclick="loadSensorStream('healthy')" class="px-2.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 cursor-pointer">Healthy Stream</button>
+          </div>
+        </div>
+        <div class="h-64">
+          <canvas id="fft-chart"></canvas>
+        </div>
+        <div class="grid grid-cols-3 gap-3 text-center text-xs">
+          <div class="p-2.5 rounded-lg bg-slate-900/80 border border-slate-800">
+            <span class="text-slate-400">Dominant Freq:</span>
+            <strong id="tel-dom-freq" class="text-cyan-300 ml-1">— Hz</strong>
+          </div>
+          <div class="p-2.5 rounded-lg bg-slate-900/80 border border-slate-800">
+            <span class="text-slate-400">RMS Resultant:</span>
+            <strong id="tel-rms" class="text-emerald-300 ml-1">— g</strong>
+          </div>
+          <div class="p-2.5 rounded-lg bg-slate-900/80 border border-slate-800">
+            <span class="text-slate-400">1D-CNN Anomaly:</span>
+            <strong id="tel-anomaly" class="text-amber-300 ml-1">—</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 glass-card p-6 space-y-4">
+        <h2 class="text-lg font-bold text-white flex items-center gap-2">
+          <i data-lucide="bar-chart-3" class="w-5 h-5 text-emerald-400"></i>
+          SHAP RUL Feature Attribution
+        </h2>
+        <div class="h-64">
+          <canvas id="shap-chart"></canvas>
+        </div>
+        <p class="text-xs text-slate-400">
+          SHAP TreeExplainer decomposes XGBoost Remaining Useful Life (days) across coupled optical crack geometry and FFT vibration features.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 3: ACI RAG Copilot & Remediation -->
+    <section id="copilot" class="grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-6 glass-card p-6 space-y-4">
+        <h2 class="text-lg font-bold text-white flex items-center gap-2">
+          <i data-lucide="file-check-2" class="w-5 h-5 text-emerald-400"></i>
+          Automated ACI Remediation &amp; Citations
+        </h2>
+        <div id="remediation-list" class="space-y-3 text-sm text-slate-200">
+          <p class="text-slate-400 text-xs">Run an inspection to generate grounded ACI 224R-01 &amp; ACI 562-19 remediation steps.</p>
+        </div>
+        <div id="citation-chips" class="flex flex-wrap gap-2 pt-2"></div>
+      </div>
+
+      <div class="lg:col-span-6 glass-card p-6 space-y-4">
+        <h2 class="text-lg font-bold text-white flex items-center gap-2">
+          <i data-lucide="bot" class="w-5 h-5 text-cyan-400"></i>
+          ACI 224R-01 / 562 Engineering RAG Copilot
+        </h2>
+        <div id="rag-answer-box" class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 text-xs text-slate-300 min-h-[150px] max-h-56 overflow-y-auto whitespace-pre-line">
+          Ask any structural code compliance question (e.g., tolerable crack widths for seawater spray, epoxy injection vs. CFRP strengthening).
+        </div>
+        <div class="flex gap-2">
+          <input id="rag-input" type="text" placeholder="Ask ACI building code copilot..." value="When should CFRP strengthening be applied per ACI 562?" class="flex-1 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:border-cyan-400 outline-none" />
+          <button id="btn-ask-rag" class="neon-btn-primary px-4 py-2 rounded-xl text-sm cursor-pointer">Ask</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Research Ablation Benchmarks -->
+    <section id="benchmarks" class="glass-card p-6 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-lg font-bold text-white flex items-center gap-2">
+          <i data-lucide="flask-conical" class="w-5 h-5 text-cyan-400"></i>
+          IEEE / Springer Reproducible Ablation Benchmarks
+        </h2>
+        <button id="btn-refresh-ablation" class="text-xs px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 cursor-pointer">
+          Refresh Benchmarks
+        </button>
+      </div>
+      <div id="ablation-table-wrap" class="overflow-x-auto text-xs text-slate-300">
+        Loading ablation metrics...
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

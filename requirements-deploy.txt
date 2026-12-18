@@ -1,0 +1,34 @@
+# Production Backend Dependencies for Hugging Face Spaces (CPU-optimized)
+# Installed with `--extra-index-url https://download.pytorch.org/whl/cpu` in Dockerfile
+# Excludes local-only dashboard packages (streamlit, plotly).
+
+# API Server
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.20
+pydantic>=2.10.0
+pyyaml>=6.0.2
+
+# Deep Learning & Computer Vision (CPU)
+torch>=2.6.0
+opencv-python-headless>=4.10.0
+pillow>=11.0.0
+
+# Numerical & Predictive Fatigue ML / XAI
+# Versions match trained pickles in models/ (scikit-learn 1.10.x, xgboost 3.x, numpy 2.x)
+numpy>=2.0.0
+pandas>=2.2.0
+scipy>=1.15.0
+scikit-learn>=1.10.0
+xgboost>=3.0.0
+shap>=0.47.0
+
+# Hybrid ACI RAG (FAISS + BM25 + SentenceTransformers)
+faiss-cpu>=1.10.0
+rank-bm25>=0.2.2
+sentence-transformers>=3.4.0
+pypdf>=5.0.0
+
+# Engineering PDF Report Generation
+reportlab>=4.3.0
+matplotlib>=3.10.0

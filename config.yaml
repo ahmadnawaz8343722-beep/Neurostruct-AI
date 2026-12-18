@@ -1,0 +1,74 @@
+# NeuroStruct-AI Global Configuration
+project:
+  name: "NeuroStruct-AI"
+  version: "1.0.0"
+  seed: 42
+  device: "auto"  # "auto", "cuda", or "cpu"
+
+paths:
+  models_dir: "models"
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  crack_images_dir: "data/raw/crack_images"
+  crack_masks_dir: "data/raw/crack_masks"
+  sensor_logs_dir: "data/raw/sensor_logs"
+  aci_docs_dir: "data/raw/aci_codes"
+  faiss_index_dir: "data/processed/faiss_index"
+  overlays_dir: "data/processed/overlays"
+  reports_dir: "data/processed/reports"
+  ablation_dir: "data/processed/ablation"
+
+cv_cnn:
+  image_size: 256
+  in_channels: 3
+  out_channels: 1
+  base_filters: 32
+  learning_rate: 0.001
+  batch_size: 8
+  epochs: 12
+  dice_weight: 0.6
+  bce_weight: 0.4
+  threshold: 0.5
+  weights_path: "models/attention_unet_crack.pth"
+
+camera_calibration:
+  focal_length_px: 1200.0
+  working_distance_mm: 500.0
+  sensor_pixel_pitch_um: 3.45
+  # Derived mm_per_pixel = working_distance_mm / focal_length_px (approx 0.4167 mm/px at 500mm)
+  default_mm_per_pixel: 0.15
+
+aci_thresholds:
+  # ACI 224R-01 Table 4.1 tolerable crack width limits (mm)
+  dry_air_mm: 0.41
+  humidity_moist_soil_mm: 0.30
+  deicing_chemicals_mm: 0.18
+  seawater_spray_mm: 0.15
+  water_retaining_mm: 0.10
+
+ml_dl_prognostics:
+  sampling_rate_hz: 200.0
+  window_size: 128
+  window_stride: 32
+  n_fft: 128
+  xgboost_path: "models/xgboost_rul.pkl"
+  rf_classifier_path: "models/rf_severity.pkl"
+  scaler_path: "models/feature_scaler.pkl"
+  sequence_dl_path: "models/cnn_bilstm_anomaly.pth"
+  dl_epochs: 15
+  dl_batch_size: 16
+  dl_lr: 0.001
+
+nlp_rag:
+  embedding_model: "all-MiniLM-L6-v2"
+  chunk_size: 450
+  chunk_overlap: 80
+  top_k_dense: 5
+  top_k_bm25: 5
+  hybrid_alpha: 0.65  # Weight for dense vector score vs BM25
+  final_top_k: 4
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins: ["*"]

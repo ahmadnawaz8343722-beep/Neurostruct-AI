@@ -1,0 +1,16 @@
+ACI 562-19: Code Requirements for Assessment, Repair, and Rehabilitation of Existing Concrete Structures
+
+Section 4.3 - Preliminary Structural Assessment and Condition Survey
+A preliminary assessment shall establish the structural system, identify visible deterioration including crack mapping (maximum width, total length, crack density, and orientation), and evaluate dynamic response characteristics such as fundamental frequency shifts and stiffness degradation.
+
+Section 5.2 - Structural Analysis and Strength Evaluation
+When crack widths exceed ACI 224R-01 serviceability limits or vibration monitoring indicates a fundamental natural frequency drop greater than 10% (stiffness loss exceeding 19%), a detailed structural analysis is mandatory. Reduced effective moment of inertia and corroded reinforcement cross-section must be incorporated into capacity calculations.
+
+Section 6.1 - Corrosion Mitigation and Durability Rehabilitation
+Where cracks exceed 0.30 mm in moist environments or 0.15 mm in seawater/deicing exposure, chloride penetration testing and half-cell potential mapping should be performed. Remediation includes cathodic protection, migrating corrosion inhibitors, or polymer-modified cementitious overlays.
+
+Section 6.4 - Externally Bonded Fiber-Reinforced Polymer (FRP) Strengthening
+For structural members exhibiting severe flexural or shear cracking (crack width > 0.41 mm) coupled with stiffness degradation or low Remaining Useful Life (RUL < 180 days), externally bonded Carbon Fiber Reinforced Polymer (CFRP) laminates or wraps designed in accordance with ACI 440.2R may be applied after epoxy crack injection to restore flexural/shear capacity and arrest crack propagation.
+
+Section 7.2 - Post-Repair Monitoring and Inspection Intervals
+Following structural rehabilitation, continuous or periodic Structural Health Monitoring (SHM) using tri-axial accelerometers and optical crack metrology is recommended. Critical members with RUL under 365 days shall be placed on 30-day inspection cycles with automated vibration anomaly alerting until modal stiffness stabilizes.

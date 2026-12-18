@@ -1,0 +1,58 @@
+{
+  "context_recall": 1.0,
+  "faithfulness": 1.0,
+  "citation_accuracy": 1.0,
+  "num_queries": 5,
+  "details": [
+    {
+      "query": "What is the maximum tolerable crack width for seawater spray exposure?",
+      "context_recall": 1,
+      "citation_accuracy": 1,
+      "faithfulness": 1,
+      "top_citations": [
+        "[ACI 224R-01 - Section 4.1 - Tolerable Crack Widths in Reinforced Concrete (Table 4.1)]",
+        "[ACI 562-19 - Section 4.3 - Preliminary Structural Assessment and Condition Survey]"
+      ]
+    },
+    {
+      "query": "When should epoxy resin injection be used to repair concrete cracks?",
+      "context_recall": 1,
+      "citation_accuracy": 1,
+      "faithfulness": 1,
+      "top_citations": [
+        "[ACI 224R-01 - Section 5.3 - Crack Repair Methods: Epoxy Injection]",
+        "[ACI 224R-01 - Section 5.4 - Routing and Sealing for Active or Non-Structural Cracks]"
+      ]
+    },
+    {
+      "query": "What frequency drop or stiffness loss triggers mandatory detailed structural analysis?",
+      "context_recall": 1,
+      "citation_accuracy": 1,
+      "faithfulness": 1,
+      "top_citations": [
+        "[ACI 562-19 - Section 5.2 - Structural Analysis and Strength Evaluation]",
+        "[ACI 562-19 - Section 7.2 - Post-Repair Monitoring and Inspection Intervals]"
+      ]
+    },
+    {
+      "query": "What strengthening method is recommended for severe cracking with RUL under 180 days?",
+      "context_recall": 1,
+      "citation_accuracy": 1,
+      "faithfulness": 1,
+      "top_citations": [
+        "[ACI 562-19 - Section 6.4 - Externally Bonded Fiber-Reinforced Polymer (FRP) Strengthening]",
+        "[ACI 562-19 - Section 7.2 - Post-Repair Monitoring and Inspection Intervals]"
+      ]
+    },
+    {
+      "query": "What inspection interval is required for critical members with RUL under 365 days?",
+      "context_recall": 1,
+      "citation_accuracy": 1,
+      "faithfulness": 1,
+      "top_citations": [
+        "[ACI 562-19 - Section 7.2 - Post-Repair Monitoring and Inspection Intervals]",
+        "[ACI 562-19 - Section 6.4 - Externally Bonded Fiber-Reinforced Polymer (FRP) Strengthening]"
+      ]
+    }
+  ]
+}

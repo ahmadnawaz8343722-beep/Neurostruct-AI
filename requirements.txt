@@ -1,0 +1,24 @@
+# NeuroStruct-AI Pinned Dependencies
+torch==2.6.0
+torchvision==0.21.0
+opencv-python-headless==4.11.0.86
+scikit-learn==1.6.1
+xgboost==2.1.4
+sentence-transformers==3.4.1
+faiss-cpu==1.10.0
+rank_bm25==0.2.2
+fastapi==0.115.11
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+streamlit==1.43.2
+plotly==6.0.0
+pypdf==5.3.1
+pydantic==2.10.6
+reportlab==4.3.1
+pyyaml==6.0.2
+shap==0.47.0
+numpy==2.2.3
+pandas==2.2.3
+scipy==1.15.2
+matplotlib==3.10.1
+pillow==11.1.0

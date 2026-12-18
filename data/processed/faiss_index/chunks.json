@@ -1,0 +1,79 @@
+[
+  {
+    "chunk_id": "ACI 224R-01::Section 1.1 - Scope and Significance of Cracking::0",
+    "code_standard": "ACI 224R-01",
+    "section": "Section 1.1 - Scope and Significance of Cracking",
+    "source": "ACI_224R_01_Crack_Control.txt",
+    "text": "[ACI 224R-01 | Section 1.1 - Scope and Significance of Cracking] Cracking in reinforced and prestressed concrete structures occurs whenever tensile stresses exceed the tensile strength of concrete. While micro-cracking is expected under service loads, excessive crack widths accelerate chloride ingress, carbonation, and reinforcing steel corrosion, reducing structural serviceability and Remaining Useful Life (RUL)."
+  },
+  {
+    "chunk_id": "ACI 224R-01::Section 4.1 - Tolerable Crack Widths in Reinforced Concrete (Table 4.1)::1",
+    "code_standard": "ACI 224R-01",
+    "section": "Section 4.1 - Tolerable Crack Widths in Reinforced Concrete (Table 4.1)",
+    "source": "ACI_224R_01_Crack_Control.txt",
+    "text": "[ACI 224R-01 | Section 4.1 - Tolerable Crack Widths in Reinforced Concrete (Table 4.1)] Under service load conditions, ACI 224R-01 Table 4.1 specifies the following maximum tolerable crack widths for reinforced concrete based on exposure condition: - Dry air or protective membrane: 0.41 mm (0.016 in.) - Humidity, moist air, or soil exposure: 0.30 mm (0.012 in.) - Deicing chemicals exposure: 0.18 mm (0.007 in.) - Seawater and seawater spray, wetting and drying: 0.15 mm (0.006 in.) - Water-retaining structures (excluding non-pressure pipes):"
+  },
+  {
+    "chunk_id": "ACI 224R-01::Section 4.1 - Tolerable Crack Widths in Reinforced Concrete (Table 4.1)::2",
+    "code_standard": "ACI 224R-01",
+    "section": "Section 4.1 - Tolerable Crack Widths in Reinforced Concrete (Table 4.1)",
+    "source": "ACI_224R_01_Crack_Control.txt",
+    "text": "[ACI 224R-01 | Section 4.1 - Tolerable Crack Widths in Reinforced Concrete (Table 4.1)] and drying: 0.15 mm (0.006 in.) - Water-retaining structures (excluding non-pressure pipes): 0.10 mm (0.004 in.) When measured surface crack widths exceed these exposure thresholds, immediate durability assessment and targeted crack sealing or structural rehabilitation are required."
+  },
+  {
+    "chunk_id": "ACI 224R-01::Section 4.2 - Flexural and Direct Tension Crack Control::3",
+    "code_standard": "ACI 224R-01",
+    "section": "Section 4.2 - Flexural and Direct Tension Crack Control",
+    "source": "ACI_224R_01_Crack_Control.txt",
+    "text": "[ACI 224R-01 | Section 4.2 - Flexural and Direct Tension Crack Control] Flexural crack width is primarily controlled by limiting reinforcement bar spacing and steel stress under service loads, as well as maintaining adequate concrete cover. In aggressive marine or deicing environments, crack widths exceeding 0.18 mm significantly increase corrosion current density in embedded rebar."
+  },
+  {
+    "chunk_id": "ACI 224R-01::Section 5.3 - Crack Repair Methods: Epoxy Injection::4",
+    "code_standard": "ACI 224R-01",
+    "section": "Section 5.3 - Crack Repair Methods: Epoxy Injection",
+    "source": "ACI_224R_01_Crack_Control.txt",
+    "text": "[ACI 224R-01 | Section 5.3 - Crack Repair Methods: Epoxy Injection] For dormant structural cracks ranging from 0.05 mm to 6.0 mm in width where structural tensile strength restoration is required, low-viscosity two-component epoxy resin injection per ACI 224.1R is recommended. Surfaces must be cleaned of laitance, oil, and loose debris, injection ports installed at spacings equal to member thickness, and pressure-injected until full penetration is verified."
+  },
+  {
+    "chunk_id": "ACI 224R-01::Section 5.4 - Routing and Sealing for Active or Non-Structural Cracks::5",
+    "code_standard": "ACI 224R-01",
+    "section": "Section 5.4 - Routing and Sealing for Active or Non-Structural Cracks",
+    "source": "ACI_224R_01_Crack_Control.txt",
+    "text": "[ACI 224R-01 | Section 5.4 - Routing and Sealing for Active or Non-Structural Cracks] For active cracks undergoing thermal or cyclic fatigue movement, rigid epoxy injection may cause secondary cracking adjacent to the repair. Routing a V-groove (6 mm to 25 mm wide) and sealing with an elastomeric polyurethane or silicone sealant accommodates cyclic movement while preventing moisture and chloride ingress."
+  },
+  {
+    "chunk_id": "ACI 562-19::Section 4.3 - Preliminary Structural Assessment and Condition Survey::0",
+    "code_standard": "ACI 562-19",
+    "section": "Section 4.3 - Preliminary Structural Assessment and Condition Survey",
+    "source": "ACI_562_19_Assessment_Repair.txt",
+    "text": "[ACI 562-19 | Section 4.3 - Preliminary Structural Assessment and Condition Survey] A preliminary assessment shall establish the structural system, identify visible deterioration including crack mapping (maximum width, total length, crack density, and orientation), and evaluate dynamic response characteristics such as fundamental frequency shifts and stiffness degradation."
+  },
+  {
+    "chunk_id": "ACI 562-19::Section 5.2 - Structural Analysis and Strength Evaluation::1",
+    "code_standard": "ACI 562-19",
+    "section": "Section 5.2 - Structural Analysis and Strength Evaluation",
+    "source": "ACI_562_19_Assessment_Repair.txt",
+    "text": "[ACI 562-19 | Section 5.2 - Structural Analysis and Strength Evaluation] When crack widths exceed ACI 224R-01 serviceability limits or vibration monitoring indicates a fundamental natural frequency drop greater than 10% (stiffness loss exceeding 19%), a detailed structural analysis is mandatory. Reduced effective moment of inertia and corroded reinforcement cross-section must be incorporated into capacity calculations."
+  },
+  {
+    "chunk_id": "ACI 562-19::Section 6.1 - Corrosion Mitigation and Durability Rehabilitation::2",
+    "code_standard": "ACI 562-19",
+    "section": "Section 6.1 - Corrosion Mitigation and Durability Rehabilitation",
+    "source": "ACI_562_19_Assessment_Repair.txt",
+    "text": "[ACI 562-19 | Section 6.1 - Corrosion Mitigation and Durability Rehabilitation] Where cracks exceed 0.30 mm in moist environments or 0.15 mm in seawater/deicing exposure, chloride penetration testing and half-cell potential mapping should be performed. Remediation includes cathodic protection, migrating corrosion inhibitors, or polymer-modified cementitious overlays."
+  },
+  {
+    "chunk_id": "ACI 562-19::Section 6.4 - Externally Bonded Fiber-Reinforced Polymer (FRP) Strengthening::3",
+    "code_standard": "ACI 562-19",
+    "section": "Section 6.4 - Externally Bonded Fiber-Reinforced Polymer (FRP) Strengthening",
+    "source": "ACI_562_19_Assessment_Repair.txt",
+    "text": "[ACI 562-19 | Section 6.4 - Externally Bonded Fiber-Reinforced Polymer (FRP) Strengthening] For structural members exhibiting severe flexural or shear cracking (crack width > 0.41 mm) coupled with stiffness degradation or low Remaining Useful Life (RUL < 180 days), externally bonded Carbon Fiber Reinforced Polymer (CFRP) laminates or wraps designed in accordance with ACI 440.2R may be applied after epoxy crack injection to restore flexural/shear capacity and arrest crack propagation."
+  },
+  {
+    "chunk_id": "ACI 562-19::Section 7.2 - Post-Repair Monitoring and Inspection Intervals::4",
+    "code_standard": "ACI 562-19",
+    "section": "Section 7.2 - Post-Repair Monitoring and Inspection Intervals",
+    "source": "ACI_562_19_Assessment_Repair.txt",
+    "text": "[ACI 562-19 | Section 7.2 - Post-Repair Monitoring and Inspection Intervals] Following structural rehabilitation, continuous or periodic Structural Health Monitoring (SHM) using tri-axial accelerometers and optical crack metrology is recommended. Critical members with RUL under 365 days shall be placed on 30-day inspection cycles with automated vibration anomaly alerting until modal stiffness stabilizes."
+  }
+]
