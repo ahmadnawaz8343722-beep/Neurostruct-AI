@@ -162,4 +162,4 @@ with tab_inspect:
             fft = res["fft_spectrum"]
             fig = go.Figure()
             fig.add_trace(go.Scatter(x=fft["frequencies_hz"], y=fft["magnitudes"], fill="tozeroy", name="FFT"))
-            fig.update_layout(title="Vibration Modal Frequency Spectrum (FFT)", xaxis_title="Hz", yaxis_title="Magnitude (g)", height=
+            fig.update_layout(title="Vibration Modal Frequency Spectrum (FFT)", xaxis_title="Hz", yaxis_title="Magnitude (g)", height=280)
